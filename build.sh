@@ -2,7 +2,6 @@
 
 set -euo pipefail
 
-sort-package-json
 pnpm i
 pnpm run format
 pnpm run lint
